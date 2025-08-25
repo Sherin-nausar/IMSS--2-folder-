@@ -1,0 +1,497 @@
+/* SMS.css - Red and White Official Theme */
+
+.sms-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  min-height: 100vh;
+}
+
+/* Header Styles */
+.sms-header {
+  background: linear-gradient(135deg, #FF0000 0%, #cc0000 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 25px rgba(255, 0, 0, 0.3);
+  text-align: center;
+}
+
+.sms-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.sms-icon {
+  font-size: 3rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.sms-subtitle {
+  font-size: 1.2rem;
+  margin: 10px 0 0 0;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+/* Template Section */
+.template-section {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 2px solid #FF0000;
+}
+
+.template-selector {
+  margin-bottom: 25px;
+}
+
+.template-label {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #FF0000;
+  margin-bottom: 10px;
+}
+
+.template-dropdown {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #FF0000;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.template-dropdown:focus {
+  outline: none;
+  border-color: #cc0000;
+  box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.1);
+}
+
+/* Template Preview Box */
+.template-preview-box {
+  background: linear-gradient(135deg, #FF0000 0%, #cc0000 100%);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(255, 0, 0, 0.3);
+  margin-top: 20px;
+}
+
+.preview-header {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.preview-title {
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.preview-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.preview-content {
+  padding: 20px;
+  background: white;
+  margin: 0;
+}
+
+.preview-text {
+  font-family: 'Courier New', monospace;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #FF0000;
+}
+
+.preview-footer {
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.preview-footer small {
+  color: rgba(255, 255, 255, 0.8);
+  font-style: italic;
+}
+
+/* Customers Section */
+.customers-section {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 2px solid #FF0000;
+}
+
+.customers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #FF0000;
+}
+
+.customers-title {
+  color: #FF0000;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.customers-count {
+  background: linear-gradient(135deg, #FF0000 0%, #cc0000 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Table Styles */
+.customers-table-container {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.customers-table thead {
+  background: linear-gradient(135deg, #FF0000 0%, #cc0000 100%);
+}
+
+.customers-table th {
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.customers-table th:first-child {
+  border-top-left-radius: 10px;
+}
+
+.customers-table th:last-child {
+  border-top-right-radius: 10px;
+}
+
+.customer-row {
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.customer-row:hover {
+  background: rgba(255, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+.customers-table td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+.shop-name {
+  font-weight: 600;
+  color: #FF0000;
+}
+
+.phone-number {
+  font-family: 'Courier New', monospace;
+  color: #495057;
+}
+
+.expiry-date {
+  font-weight: 500;
+  color: #dc3545;
+}
+
+/* Send Button */
+.send-btn {
+  background: linear-gradient(135deg, #FF0000 0%, #cc0000 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(255, 0, 0, 0.3);
+}
+
+.send-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 0, 0, 0.4);
+}
+
+.send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.send-btn:active {
+  transform: translateY(0);
+}
+
+/* No Customers State */
+.no-customers {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.no-customers-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.no-customers-icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.no-customers-content p {
+  font-size: 1.1rem;
+  color: #FF0000;
+  font-weight: 600;
+  margin: 0;
+}
+
+.no-customers-content small {
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .sms-container {
+    padding: 15px;
+  }
+  
+  .sms-title {
+    font-size: 2rem;
+  }
+  
+  .sms-icon {
+    font-size: 2.5rem;
+  }
+  
+  .template-section,
+  .customers-section {
+    padding: 20px;
+  }
+  
+  .customers-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  
+  .customers-table {
+    font-size: 0.9rem;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sms-title {
+    font-size: 1.5rem;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .template-preview-box {
+    margin: 15px -10px;
+  }
+  
+  .preview-text {
+    font-size: 0.85rem;
+  }
+}
+
+/* Error Message Styles */
+.error-message {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.3);
+}
+
+.error-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.error-message div {
+  flex-grow: 1;
+}
+
+.error-message strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.error-message p {
+  margin: 5px 0 10px 0;
+  opacity: 0.9;
+}
+
+.retry-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.retry-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Loading States */
+.loading-customers {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.loading-spinner {
+  font-size: 2rem;
+  animation: spin 2s linear infinite;
+}
+
+.loading-content p {
+  color: #FF0000;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Urgent Badge */
+.urgent-badge {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-left: 10px;
+  display: inline-block;
+  animation: pulse 2s infinite;
+}
+
+/* Days Remaining */
+.days-remaining {
+  display: block;
+  color: #dc3545;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+/* Enhanced Customer Row */
+.customer-row:hover .urgent-badge {
+  animation: none;
+  transform: scale(1.1);
+}
+
+.customer-row:hover .days-remaining {
+  color: #FF0000;
+}
+
+/* Loading Animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.send-btn:disabled span::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+  margin-right: 8px;
+}
+
+/* Enhanced Button States */
+.send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.send-btn[title*="No phone"] {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+}
+
+.send-btn[title*="No phone"]:hover {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+  transform: none;
+}

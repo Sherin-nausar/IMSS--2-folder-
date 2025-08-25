@@ -1,0 +1,74 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.full-screen-bg {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff0000, #ff6b6b);
+}
+
+.login-container {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  width: 35vw;
+  max-width: 450px;
+  min-width: 320px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  color: #6d2c2c;
+}
+
+h3.text-center {
+  color: #ff0000;
+}
+
+/* Custom red button to replace Bootstrap blue */
+.btn-maroon {
+  background-color: #ff0000;
+  border-color: #ff0000;
+  color: white;
+}
+
+.btn-maroon:hover {
+  background-color: #cc0000;
+  border-color: #cc0000;
+  color: white;
+}
+
+.input-group-text {
+  background-color: #ffe9e9;
+  border-color: #ff9999;
+}
+
+.form-label {
+  color: #ff0000;
+}
+
+.form-control {
+  border-color: #d4a5a5;
+}
+
+.form-control:focus {
+  border-color: #a05252;
+  box-shadow: 0 0 0 0.2rem rgba(160, 82, 82, 0.25);
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #6d2c2c;
+  border-color: #f5c6cb;
+}
+
+.text-muted {
+  color: #6d2c2c !important;
+}
+
+.spinner-border {
+  color: white;
+}

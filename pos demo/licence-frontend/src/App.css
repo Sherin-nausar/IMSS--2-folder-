@@ -1,0 +1,59 @@
+/* Make sure html and body take full viewport height */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevent overall page scroll */
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Root app layout: sidebar + main content */
+.app-layout {
+  display: flex;
+  height: 100vh;    /* full viewport height */
+  width: 100vw;     /* full viewport width */
+  overflow: hidden; /* no scrollbars here */
+}
+
+/* Sidebar fixed width, full height */
+.sidebar {
+  width: 280px;     /* adjust as needed */
+  height: 100vh;
+  background-color: #800000; /* maroon color */
+  color: white;
+  overflow-y: auto; /* scroll if sidebar content too tall */
+  box-sizing: border-box;
+  padding: 1rem;
+}
+
+/* Main content fills remaining space */
+.main-content {
+  flex-grow: 1;         /* fill remaining width */
+  height: 100vh;        /* full viewport height */
+  overflow-y: auto;     /* vertical scroll if content overflow */
+  overflow-x: hidden;   /* prevent horizontal scroll */
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: #f8f9fa;
+}
+
+/* Dashboard container stretches fully but no overflow */
+.dashboard-container {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Chart box with shadow and max width */
+.chart-box {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  overflow-x: auto; /* horizontal scroll if needed inside chart */
+}
